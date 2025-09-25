@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Haridy | Network & Cybersecurity Technologist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+        }
+        .card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+        }
+        .project-image {
+            height: 250px;
+            object-fit: cover;
+            width: 100%;
+        }
+        /* Custom styles for glowing button effect */
+        .glowing-btn {
+            position: relative;
+            z-index: 0;
+            overflow: hidden;
+        }
+        .glowing-btn::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: conic-gradient(from 0deg, #60a5fa, #c7d2fe, #fde68a, #f97316, #ef4444, #be123c, #8b5cf6, #3b82f6);
+            animation: rotate 4s linear infinite;
+        }
+        .glowing-btn::after {
+            content: '';
+            position: absolute;
+            z-index: -1;
+            inset: 5px;
+            background: #1e293b;
+            border-radius: 9999px;
+        }
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="selection:bg-cyan-300 selection:text-cyan-900">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-slate-950/70 backdrop-blur-sm shadow-lg py-4">
+        <div class="container flex justify-between items-center px-4 md:px-8">
+            <a href="#home" class="text-2xl font-bold text-sky-400 hover:text-sky-300 transition-colors">Mohamed Haridy</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#projects" class="text-slate-300 hover:text-sky-400 transition-colors">Projects</a>
+                <a href="#skills" class="text-slate-300 hover:text-sky-400 transition-colors">Skills</a>
+                <a href="#certifications" class="text-slate-300 hover:text-sky-400 transition-colors">Certifications</a>
+                <a href="#contact" class="text-slate-300 hover:text-sky-400 transition-colors">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-slate-300 hover:text-sky-400 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900/90 py-4 mt-2">
+            <a href="#projects" class="block py-2 px-4 text-center text-slate-300 hover:bg-slate-800 transition-colors">Projects</a>
+            <a href="#skills" class="block py-2 px-4 text-center text-slate-300 hover:bg-slate-800 transition-colors">Skills</a>
+            <a href="#certifications" class="block py-2 px-4 text-center text-slate-300 hover:bg-slate-800 transition-colors">Certifications</a>
+            <a href="#contact" class="block py-2 px-4 text-center text-slate-300 hover:bg-slate-800 transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container px-4 md:px-8 py-16 space-y-24">
+
+        <!-- Hero Section -->
+        <section id="home" class="text-center py-20 md:py-32">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-4 leading-tight">Mohamed Haridy</h1>
+            <h2 class="text-2xl md:text-3xl font-light text-slate-400 mb-8">Network & Cybersecurity Technologist</h2>
+            <p class="text-lg text-slate-300 max-w-2xl mx-auto mb-10">
+                Aspiring Communication and Electronics Engineer with a passion for network security and administration. My hands-on lab experience with **Fortinet**, **Cisco**, and **Wireshark** complements my certifications, allowing me to build and secure robust network infrastructures.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="#projects" class="glowing-btn text-white text-lg font-semibold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transition-all duration-300">
+                    <span class="relative z-10">Explore My Projects</span>
+                </a>
+                <a href="https://www.linkedin.com/in/mohamed-haridy07" target="_blank" class="text-lg text-slate-400 hover:text-sky-400 transition-colors duration-300">View LinkedIn Profile &rarr;</a>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-12">
+            <h3 class="text-3xl font-bold text-center text-white mb-12">My Technical Projects</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Project Card 1: Fortinet Perimeter Defense -->
+                <div class="card rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/800x450/1e293b/e2e8f0?text=Fortinet+Perimeter+Defense" alt="Fortinet Perimeter Defense project" class="project-image">
+                    <div class="p-6">
+                        <h4 class="text-xl font-semibold mb-2 text-white">Fortinet Perimeter Defense</h4>
+                        <p class="text-slate-400 text-sm mb-4">
+                            Implemented and configured a simulated FortiGate firewall to secure a corporate network, including NAT policies and a remote access VPN.
+                        </p>
+                        <ul class="flex flex-wrap gap-2 text-xs font-medium text-sky-200">
+                            <li class="bg-sky-700/30 rounded-full px-3 py-1">Fortinet</li>
+                            <li class="bg-sky-700/30 rounded-full px-3 py-1">GNS3</li>
+                            <li class="bg-sky-700/30 rounded-full px-3 py-1">VPN</li>
+                            <li class="bg-sky-700/30 rounded-full px-3 py-1">Network Security</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project Card 2: Inter-VLAN Routing -->
+                <div class="card rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/800x450/1e293b/e2e8f0?text=Inter-VLAN+Routing" alt="Inter-VLAN Routing project" class="project-image">
+                    <div class="p-6">
+                        <h4 class="text-xl font-semibold mb-2 text-white">Inter-VLAN Routing</h4>
+                        <p class="text-slate-400 text-sm mb-4">
+                            Segmented a network in Packet Tracer using VLANs and configured a router to allow communication between them via Router-on-a-Stick.
+                        </p>
+                        <ul class="flex flex-wrap gap-2 text-xs font-medium text-sky-200">
+                            <li class="bg-sky-700/30 rounded-full px-3 py-1">Cisco Packet Tracer</li>
+                            <li class="bg-sky-700/30 rounded-full px-3 py-1">VLANs</li>
+                            <li class="bg-sky-700/30 rounded-full px-3 py-1">Routing</li>
+                            <li class="bg-sky-700/30 rounded-full px-3 py-1">IOS</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Project Card 3: Wireshark Analysis -->
+                <div class="card rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/800x450/1e293b/e2e8f0?text=Network+Traffic+Analysis" alt="Network Traffic Analysis project" class="project-image">
+                    <div class="p-6">
+                        <h4 class="text-xl font-semibold mb-2 text-white">Network Traffic Analysis</h4>
+                        <p class="text-slate-400 text-sm mb-4">
+                            Used Wireshark to capture and analyze network traffic, identifying protocols and detecting suspicious activity to demonstrate threat hunting skills.
+                        </p>
+                        <ul class="flex flex-wrap gap-2 text-xs font-medium text-sky-200">
+                            <li class="bg-sky-700/30 rounded-full px-3 py-1">Wireshark</li>
+                            <li class="bg-sky-700/30 rounded-full px-3 py-1">Cyber Ops</li>
+                            <li class="bg-sky-700/30 rounded-full px-3 py-1">TCP/IP</li>
+                            <li class="bg-sky-700/30 rounded-full px-3 py-1">Security Monitoring</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-12">
+            <h3 class="text-3xl font-bold text-center text-white mb-12">Technical Skills</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Networking Skills Card -->
+                <div class="card rounded-xl p-6 shadow-xl">
+                    <h4 class="text-xl font-semibold text-white mb-4">Networking & Systems</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li>**Certifications:** CCNA (Fundamentals), HCIA-DATACOM</li>
+                        <li>**Concepts:** VLANs, Subnetting, TCP/IP, OSI Model, Routing</li>
+                        <li>**OS:** Linux, Windows Server</li>
+                    </ul>
+                </div>
+
+                <!-- Cybersecurity Skills Card -->
+                <div class="card rounded-xl p-6 shadow-xl">
+                    <h4 class="text-xl font-semibold text-white mb-4">Cybersecurity</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li>**Certifications:** HCIA-SECURITY, Cyber Ops Associate</li>
+                        <li>**Concepts:** Fortinet Firewall, ACLs, Security Monitoring, IDS, SIEM</li>
+                        <li>**Principles:** Confidentiality, Integrity, Availability (CIA)</li>
+                    </ul>
+                </div>
+
+                <!-- Tools & Software Card -->
+                <div class="card rounded-xl p-6 shadow-xl">
+                    <h4 class="text-xl font-semibold text-white mb-4">Tools & Software</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li>**Simulation:** Cisco Packet Tracer, GNS3</li>
+                        <li>**Analysis:** Wireshark</li>
+                        <li>**Programming:** C++, Arduino</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="py-12">
+            <h3 class="text-3xl font-bold text-center text-white mb-12">Certifications & Education</h3>
+            <div class="flex flex-col items-center space-y-6 text-center">
+                <div class="card rounded-xl p-6 shadow-xl w-full max-w-2xl">
+                    <h4 class="text-lg font-semibold text-white">HCIA-SECURITY by Huawei Academy</h4>
+                    <p class="text-slate-400">Completed August 2024</p>
+                </div>
+                <div class="card rounded-xl p-6 shadow-xl w-full max-w-2xl">
+                    <h4 class="text-lg font-semibold text-white">HCIA-DATACOM by Huawei Academy</h4>
+                    <p class="text-slate-400">Completed July 2024</p>
+                </div>
+                <div class="card rounded-xl p-6 shadow-xl w-full max-w-2xl">
+                    <h4 class="text-lg font-semibold text-white">Cyber Ops Associate (90 Hours)</h4>
+                    <p class="text-slate-400">Completed July 2025</p>
+                </div>
+                <div class="card rounded-xl p-6 shadow-xl w-full max-w-2xl">
+                    <h4 class="text-lg font-semibold text-white">Bachelor of Communication and Electronics Engineering</h4>
+                    <p class="text-slate-400">Sohag University | Sept 2021 - Present</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-12 text-center">
+            <h3 class="text-3xl font-bold text-white mb-6">Let's Connect</h3>
+            <p class="text-slate-400 mb-8 max-w-xl mx-auto">
+                I am eager to apply my technical skills and learn from experienced professionals. Please feel free to reach out to discuss my work or potential opportunities.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="mailto:mohamed.haridy077@gmail.com" class="text-lg text-white font-semibold py-3 px-6 rounded-full bg-sky-600 hover:bg-sky-500 transition-colors">
+                    Email Me
+                </a>
+                <a href="tel:+201095463245" class="text-lg text-white font-semibold py-3 px-6 rounded-full bg-slate-700 hover:bg-slate-600 transition-colors">
+                    Call Me
+                </a>
+                <a href="https://www.linkedin.com/in/mohamed-haridy07" target="_blank" class="text-lg text-slate-400 hover:text-sky-400 transition-colors">
+                    LinkedIn
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950/70 text-center text-slate-500 py-8">
+        <p>&copy; 2024 Mohamed Haridy. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript for smooth scrolling and mobile menu -->
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
